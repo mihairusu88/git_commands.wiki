@@ -34,10 +34,10 @@
 			<td>Create a local copy of a remote repository</td>
 		</tr>
 		<tr>
-			<td colspan="2"><b>E.g:</b> <code>git clone https://github.com/mihairusu88/learn-docker.git</code></td>
+			<td colspan="2"><b>E.g:</b> <code>git clone https://github.com/johndoe/my-repository.git</code></td>
 		</tr>
 		<tr>
-			<td colspan="2"><b>E.g:</b> <code>git clone ssh://git@github.com/mihairusu88/learn-docker.git</code></td>
+			<td colspan="2"><b>E.g:</b> <code>git clone ssh://git@github.com/johndoe/my-repository.git</code></td>
 		</tr>
 	</tbody>
 </table>
