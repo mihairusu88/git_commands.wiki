@@ -14,3 +14,8 @@
 ***
 * `git add [filename.txt]` - Add a filename to the staging area
 * `git add -A` or `git add .` - Add all new and changed files to the staging area
+### Commit changes
+***
+* `git commit -m "[message]"`<br /><br />
+**E.g:** `git commit -m "Added some new code in index.html"`
+
