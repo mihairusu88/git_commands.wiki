@@ -1,4 +1,5 @@
-### [Initialize Git Repository](#initialize-git-repository)
+### Initialize
+***
 <table>
 	<thead>
 		<tr>
@@ -8,62 +9,276 @@
 	</thead>
 	<tbody>
 		<tr>
-			<td>`git init`</td>
+			<td><code>git init</code></td>
 			<td>Initialize a local Git repository</td>
 		</tr>
 	</tbody>
 </table>
 
-### Initialize a local Git repository
+
+### Create
 ***
-* `git init`
-### Create a local copy of a remote repository
+<table>
+	<thead>
+		<tr>
+			<th>Command</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+				<code>git clone https://github.com/[username]/[repository].git</code><br/>
+				<code>git clone ssh://git@github.com/[username]/[repository].git</code>
+			</td>
+			<td>Create a local copy of a remote repository</td>
+		</tr>
+		<tr>
+			<td colspan="2"><b>E.g:</b> <code>git clone https://github.com/mihairusu88/learn-docker.git</code></td>
+		</tr>
+		<tr>
+			<td colspan="2"><b>E.g:</b> <code>git clone ssh://git@github.com/mihairusu88/learn-docker.git</code></td>
+		</tr>
+	</tbody>
+</table>
+
+### Status
 ***
-* `git clone https://github.com/[username]/[repository].git`
-* `git clone ssh://git@github.com/[username]/[repository].git`<br/><br />
-**E.g:** `git clone https://github.com/mihairusu88/learn-docker.git`<br />
-**E.g:** `git clone ssh://git@github.com/mihairusu88/learn-docker.git`<br />
-### Check status
-***
-* `git status`
+<table>
+	<thead>
+		<tr>
+			<th>Command</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+				<code>git status</code>
+			</td>
+			<td>Check status</td>
+		</tr>
+	</tbody>
+</table>
+
 ### Adding files
 ***
-* `git add [filename]` - Add a filename to the staging area<br><br>
-**E.g:** `git add index.html`<br><br>
-* `git add -A` or `git add .` - Add all new and changed files to the staging area
+<table>
+	<thead>
+		<tr>
+			<th>Command</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+				<code>git add [filename]</code>
+			</td>
+			<td>Add a filename to the staging area</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git add -A</code><br />
+				<code>git add .</code>
+			</td>
+			<td>Add all new and changed files to the staging area</td>
+		</tr>
+	</tbody>
+</table>
+
 ### Commit changes
 ***
-* `git commit -m "[message]"`<br /><br />
-**E.g:** `git commit -m "Added some new code in index.html"`
+<table>
+	<thead>
+		<tr>
+			<th>Command</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+				<code>git commit -m "[message]"</code>
+			</td>
+			<td>Commit changes</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git commit -m "Added some new code in index.html"</code>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
 ### Branching & Merging
 ***
-* `git branch` - List branches (the asterisk denotes the current branch)
-* `git branch -a` - List all branches (local and remote)
-* `git branch [branch_name]` - Create a new branch<br /><br />
-**E.g:** `git branch development`<br/><br/>
-* `git branch -d [branch_name]` - Delete a branch<br /><br/>
-**E.g:** `git branch -d development`<br/><br/>
-* `git checkout -b [branch_name]` - Create a new branch and switch to it<br/><br/>
-**E.g:** `git checkout -b development`<br/><br/>
-* `git checkout -b [branch_name] origin/[branch_name]` - Clone a remote branch and switch to it<br/><br/>
-**E.g:** `git checkout -b development origin/master`<br/><br/>
-* `git checkout [branch_name]` - Switch to a branch<br/><br/>
-**E.g:** `git checkout development`<br/><br/>
-* `git checkout -` - Switch to the branch last checked out<br/><br/>
-* `git checkout -- [filename]` - Discard changes to a file<br/><br/>
-**E.g:** `git checkout -- index.html`<br/><br/>
-* `git merge [branch_name]` - Merge a branch into the active branch<br/><br/>
-**E.g:** `git merge development`<br/><br/>
-* `git merge [source_branch] [target_branch]` - Merge a branch into a target branch<br/><br/>
-**E.g:** `git merge development master`<br/><br/>
-* `git stash` - Stash changes in a dirty working directory
-* `git stash clear` - Remove all stashed entries
+<table>
+	<thead>
+		<tr>
+			<th>Command</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+				<code>git branch</code>
+			</td>
+			<td>List branches (the asterisk denotes the current branch)</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git branch -a</code>
+			</td>
+			<td>List all branches (local and remote)</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git branch [branch_name]</code>
+			</td>
+			<td>Create a new branch</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git branch development</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git branch -d [branch_name]</code>
+			</td>
+			<td>Delete a branch</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git branch -d development</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git checkout -b [branch_name]</code>
+			</td>
+			<td>Create a new branch and switch to it</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git checkout -b development</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git checkout [branch_name]</code>
+			</td>
+			<td>Switch to a branch</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git checkout development</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git checkout -</code>
+			</td>
+			<td>Switch to the branch last checked out</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git checkout -- [filename]</code>
+			</td>
+			<td>Discard changes to a file</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git checkout -- index.html</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git merge [branch_name]</code>
+			</td>
+			<td>Merge a branch into the active branch</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git merge development</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git merge [source_branch] [target_branch]</code>
+			</td>
+			<td>Merge a branch into a target branch</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git merge development master</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git stash</code>
+			</td>
+			<td>Stash changes in a dirty working directory</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git stash clear</code>
+			</td>
+			<td>Remove all stashed entries</td>
+		</tr>
+	</tbody>
+</table>
+
 ### Updating Projects
 ***
-* `git push origin [branch_name]` - Push a branch to your remote repository<br/><br/>
-**E.g:** `git push origin development`<br/><br/>
-* `git push -u origin [branch_name]` - Push changes to remote repository (and remember the branch)<br/><br/>
-**E.g:** `git push -u origin development`<br/><br/>
-* `git push` - Push changes to remote repository (remembered branch)
-* `git push origin --delete [branch name]` - Delete a remote branch<br/><br/>
-**E.g:** `git push origin --delete development`<br/><br/>
+<table>
+	<thead>
+		<tr>
+			<th>Command</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+				<code>git push origin [branch_name]</code>
+			</td>
+			<td>Push a branch to your remote repository</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git push origin development</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git push -u origin [branch_name]</code>
+			</td>
+			<td>Push changes to remote repository (and remember the branch)</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git push -u origin development</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git push</code>
+			</td>
+			<td>Push changes to remote repository (remembered branch)</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git push origin --delete [branch name]</code>
+			</td>
+			<td>Delete a remote branch</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git push origin --delete development</code>
+			</td>
+		</tr>
+	</tbody>
+</table>
