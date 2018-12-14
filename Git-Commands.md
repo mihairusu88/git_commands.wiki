@@ -1,3 +1,19 @@
+### [Initialize Git Repository](#initialize-git-repository)
+<table>
+	<thead>
+		<tr>
+			<th>Command</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>`git init`</td>
+			<td>Initialize a local Git repository</td>
+		</tr>
+	</tbody>
+</table>
+
 ### Initialize a local Git repository
 ***
 * `git init`
@@ -42,4 +58,12 @@
 **E.g:** `git merge development master`<br/><br/>
 * `git stash` - Stash changes in a dirty working directory
 * `git stash clear` - Remove all stashed entries
-
+### Updating Projects
+***
+* `git push origin [branch_name]` - Push a branch to your remote repository<br/><br/>
+**E.g:** `git push origin development`<br/><br/>
+* `git push -u origin [branch_name]` - Push changes to remote repository (and remember the branch)<br/><br/>
+**E.g:** `git push -u origin development`<br/><br/>
+* `git push` - Push changes to remote repository (remembered branch)
+* `git push origin --delete [branch name]` - Delete a remote branch<br/><br/>
+**E.g:** `git push origin --delete development`<br/><br/>
