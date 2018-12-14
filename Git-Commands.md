@@ -280,5 +280,59 @@
 				<b>E.g:</b> <code>git push origin --delete development</code>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<code>git reset --hard HEAD</code>
+			</td>
+			<td>Scrap uncommitted state and return the working tree to the last committed state</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git reset --hard HEAD~1</code>
+			</td>
+			<td>Delete the latest commit, and return to the one previous (one before HEAD)</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git rm --cached [file/folder]</code>
+			</td>
+			<td>Stop a file being tracked (but do not delete it from the working directory, add to .gitignore etc after this)</td>
+		</tr>
+	</tbody>
+</table>
+
+### Inspection & Comparison
+***
+<table>
+	<thead>
+		<tr>
+			<th>Command</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+				<code>git log</code>
+			</td>
+			<td>View changes</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git log --summary</code>
+			</td>
+			<td>View changes (detailed)</td>
+		</tr>
+		<tr>
+			<td>
+				<code>git diff [source_branch] [target_branch]</code>
+			</td>
+			<td>Preview changes before merging</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<b>E.g:</b> <code>git diff development master</code>
+			</td>
+		</tr>
 	</tbody>
 </table>
