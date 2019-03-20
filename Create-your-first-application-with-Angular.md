@@ -13,13 +13,12 @@ Angular requires Node.js.
 
 ### Step 3: Serve the application
 ***
-<code>cd my-app <br>ng serve --open</code> or <br>
-<code>ng s -o</code>
+<code>cd my-app</code><br>
+<code>ng serve --open</code> or <code>ng s -o</code>
 
 ### Create new components with Angular CLI
 *** 
-<code>ng generate component cards</code> or <br>
-<code>ng g c cards</code><br>
+<code>ng generate component cards</code> or <code>ng g c cards</code><br>
 
 This will create a folder "cards"(/app/cards) with all files needed inside your app root folder, and import automaticaly into app.module.ts located into /app folder.
 
@@ -28,5 +27,5 @@ This will create a folder "cards"(/app/cards) with all files needed inside your 
 <code>npm install --save bootstrap@[version]</code><br>
 e.g: <code>npm install --save bootstrap@3</code>
 
-After finished edit my-app/angular.json and add source to "architect" -> "build" -> "styles".
-<code>"architect": { "build": { "styles": ["src/styles.css", "node_modules/bootstrap/dist/css/bootstrap.min.css"] } }</code>
+After finished edit my-app/angular.json and add source to "architect" -> "build" -> "styles".<br>
+e.g: <code>"architect": { "build": { "styles": ["src/styles.css", "node_modules/bootstrap/dist/css/bootstrap.min.css"] } }</code>
