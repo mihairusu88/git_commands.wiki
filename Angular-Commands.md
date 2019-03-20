@@ -22,3 +22,11 @@ Angular requires Node.js.
 <code>ng g c cards</code><br>
 
 This will create a folder "cards"(/app/cards) with all files needed inside your app root folder, and import automaticaly into app.module.ts located into /app folder.
+
+### Add Bootstrap for Styling
+***
+<code>npm install --save bootstrap@[version]</code><br>
+e.g: <code>npm install --save bootstrap@3</code>
+
+After finished edit my-app/angular.json and add source url to "architect" -> "build" -> "styles".
+<code>"architect": { "build": { "styles": ["src/styles.css", "node_modules/bootstrap/dist/css/bootstrap.min.css"] } }</code>
