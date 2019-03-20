@@ -24,8 +24,8 @@ This will create a folder "cards"(/app/cards) with all files needed inside your 
 
 ### Add Bootstrap for Styling
 ***
-<code>npm install --save bootstrap@[version]</code><br>
+<code>npm install --save bootstrap@[version]</code><br><br>
 e.g: <code>npm install --save bootstrap@3</code>
 
-After finished edit my-app/angular.json and add source to "architect" -> "build" -> "styles".<br>
+After finished edit my-app/angular.json and add source to "architect" -> "build" -> "styles".<br><br>
 e.g: <code>"architect": { "build": { "styles": ["src/styles.css", "node_modules/bootstrap/dist/css/bootstrap.min.css"] } }</code>
