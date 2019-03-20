@@ -28,5 +28,5 @@ This will create a folder "cards"(/app/cards) with all files needed inside your 
 <code>npm install --save bootstrap@[version]</code><br>
 e.g: <code>npm install --save bootstrap@3</code>
 
-After finished edit my-app/angular.json and add source url to "architect" -> "build" -> "styles".
+After finished edit my-app/angular.json and add source to "architect" -> "build" -> "styles".
 <code>"architect": { "build": { "styles": ["src/styles.css", "node_modules/bootstrap/dist/css/bootstrap.min.css"] } }</code>
