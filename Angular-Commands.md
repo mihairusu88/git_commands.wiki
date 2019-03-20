@@ -7,4 +7,15 @@ Angular requires Node.js.
 ***
 <code>npm install -g @angular/cli</code>
 
+### Step 2: Create a workspace and initial application
+***
+<code>ng new my-app</code>
 
+### Step 3: Serve the application
+***
+<code>cd my-app <br>ng serve --open or ng s -o</code>
+
+### Create new components with Angular CLI
+*** 
+<code>ng generate component cards or ng g c cards</code>
+This will create a folder "cards"(/app/cards) with all files needed inside your app root folder, and import automaticaly into app.module.ts located into /app folder.
